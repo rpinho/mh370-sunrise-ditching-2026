@@ -1,5 +1,7 @@
 # MH370 Sunrise Ditching Physics & Bayesian Test (2026)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25163950.svg)](https://doi.org/10.5281/zenodo.25163950)
+
 > **Policy Notice:** This archival open-science repository is under a **social embargo** (no X/social media promotion or external outreach). See [`LAUNCH_FACTS.md`](LAUNCH_FACTS.md).
 
 A pre-registered physical and hierarchical Bayesian test of the **Malaysia Airlines Flight 370 (MH370) Sunrise Ditching hypothesis** along the `20°S–40°S` 7th arc at `2014-03-08 00:19:29 UTC`. Three independent models — **Model A** (dual solar ephemeris + refraction + FL350 horizon dip), **Model B** (RK4 Boeing 777-200ER unpowered glide kinematics with March-8 wind sensitivity), and **Model C** (hierarchical Bayesian compatibility) — are calibrated on **4,500 synthetic & null control trials** and **four historical water-impact benchmarks** (`US1549`, `ET961`, `ALM980`, `AF447`).
@@ -113,3 +115,20 @@ PYTHONPATH=src python -m mh370_sunrise.run_pipeline
 ## License
 
 Released under [CC-BY-4.0](LICENSE).
+
+---
+
+## Citation
+
+```bibtex
+@software{pinho_2026_mh370_sunrise_ditching,
+  author       = {Pinho, Ricardo},
+  title        = {{Physical and Bayesian Test of the MH370 Sunrise Ditching Hypothesis Along the 7th Arc}},
+  month        = dec,
+  year         = 2026,
+  publisher    = {Zenodo},
+  version      = {1.0.0},
+  doi          = {10.5281/zenodo.25163950},
+  url          = {https://doi.org/10.5281/zenodo.25163950}
+}
+```

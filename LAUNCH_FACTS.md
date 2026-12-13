@@ -5,7 +5,7 @@
 
 ## Publication & Provenance
 - **Repository:** https://github.com/rpinho/mh370-sunrise-ditching-2026
-- **Zenodo DOI:** *(minting in progress — updated upon publication)*
+- **Zenodo DOI:** https://doi.org/10.5281/zenodo.25163950 (Concept DOI: `10.5281/zenodo.25163949`; Record: https://zenodo.org/records/25163950)
 - **Author:** Ricardo Pinho (ORCID: `0009-0006-2744-2599`)
 - **AI-Assistance Disclosure:** Directed by Ricardo Pinho; analysis and independent blind CLEAN_ROOM refereeing (R1) performed by AI agents; numbers reproduced bit-for-bit from a fresh clone. Not externally peer-reviewed.
 - **Independent Blind Referee Verdict:** R1 `VERDICT: ACCEPT` (`10/10` pytest passed, independent 3rd-ephemeris NOAA cross-check, closed-form analytical RK4 glide verification, bit-for-bit fresh-clone reproducibility verified — see `REFEREE_R1.md`).
