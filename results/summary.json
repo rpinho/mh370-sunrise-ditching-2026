@@ -1,0 +1,608 @@
+{
+  "historical_controls": [
+    {
+      "name": "US1549",
+      "dt_utc_iso": "2009-01-15T20:30:43+00:00",
+      "lat_deg": 40.7695,
+      "lon_deg": -74.0046,
+      "geom_el_a1_deg": 12.042859524365364,
+      "geom_el_a2_deg": 12.042810407587243,
+      "ephemeris_diff_deg": 4.9116778120250615e-05,
+      "ln_bf_light_debris": 5.56626717229866,
+      "passed": true,
+      "glide_time_min": 1.951287269034666
+    },
+    {
+      "name": "ET961",
+      "dt_utc_iso": "1996-11-23T12:19:41+00:00",
+      "lat_deg": -11.3728,
+      "lon_deg": 43.3069,
+      "geom_el_a1_deg": 39.754738468106396,
+      "geom_el_a2_deg": 39.753470598999044,
+      "ephemeris_diff_deg": 0.0012678691073517712,
+      "ln_bf_light_debris": 2.4573145608279523,
+      "passed": true,
+      "glide_time_min": null
+    },
+    {
+      "name": "ALM980",
+      "dt_utc_iso": "1970-05-02T19:49:00+00:00",
+      "lat_deg": 17.5,
+      "lon_deg": -63.05,
+      "geom_el_a1_deg": 37.43096336180253,
+      "geom_el_a2_deg": 37.42892540962141,
+      "ephemeris_diff_deg": 0.0020379521811264567,
+      "ln_bf_light_debris": 2.4817792493949002,
+      "passed": true,
+      "glide_time_min": null
+    },
+    {
+      "name": "AF447",
+      "dt_utc_iso": "2009-06-01T02:14:28+00:00",
+      "lat_deg": 3.05,
+      "lon_deg": -30.56,
+      "geom_el_a1_deg": -64.64687785809103,
+      "geom_el_a2_deg": -64.64908759168335,
+      "ephemeris_diff_deg": 0.0022097335923234596,
+      "ln_bf_light_debris": -6.319182115075763,
+      "passed": true,
+      "glide_time_min": null
+    }
+  ],
+  "synthetic_and_null_swarm": {
+    "total_trials": 4500,
+    "n_injections": 1500,
+    "n_shuffled_epoch": 1500,
+    "n_shifted_lon": 1500,
+    "injection_tpr_h1": 1.0,
+    "injection_fpr_h0": 0.0,
+    "injection_lat_recovery_rms_deg": 0.05723735692921423,
+    "shuffled_epoch_straddles_sunrise_frac": 0.114,
+    "shuffled_epoch_mean_daylight_frac": 0.4955609756097561,
+    "shuffled_epoch_mean_civil_twilight_frac": 0.5299512195121951,
+    "shifted_lon_straddles_sunrise_frac": 0.106,
+    "shifted_lon_mean_daylight_frac": 0.5101463414634146,
+    "gate_passed": true
+  },
+  "model_a": {
+    "fl350_eff_dip_deg": 3.091674754425032,
+    "fl350_sunrise_geom_el_deg": -3.9250080877583655,
+    "max_a1_a2_ephemeris_diff_deg": 0.0003209127243807841,
+    "thresholds_by_epoch": {
+      "00:19:29": {
+        "nautical_twilight_lat_deg": null,
+        "civil_twilight_lat_deg": null,
+        "fl350_cockpit_sunrise_lat_deg": null,
+        "sea_level_sunrise_lat_deg": -40.6634948884113,
+        "visual_swell_plus2_lat_deg": -38.96254252948583,
+        "visual_swell_plus6_lat_deg": -35.84603701134227
+      },
+      "00:30:00": {
+        "nautical_twilight_lat_deg": null,
+        "civil_twilight_lat_deg": null,
+        "fl350_cockpit_sunrise_lat_deg": null,
+        "sea_level_sunrise_lat_deg": null,
+        "visual_swell_plus2_lat_deg": -40.202451233219854,
+        "visual_swell_plus6_lat_deg": -37.57676274035551
+      },
+      "00:37:00": {
+        "nautical_twilight_lat_deg": null,
+        "civil_twilight_lat_deg": null,
+        "fl350_cockpit_sunrise_lat_deg": null,
+        "sea_level_sunrise_lat_deg": null,
+        "visual_swell_plus2_lat_deg": -40.89939491362528,
+        "visual_swell_plus6_lat_deg": -38.56220789892419
+      },
+      "00:40:00": {
+        "nautical_twilight_lat_deg": null,
+        "civil_twilight_lat_deg": null,
+        "fl350_cockpit_sunrise_lat_deg": null,
+        "sea_level_sunrise_lat_deg": null,
+        "visual_swell_plus2_lat_deg": -41.1697368113462,
+        "visual_swell_plus6_lat_deg": -38.94877066613144
+      },
+      "00:45:00": {
+        "nautical_twilight_lat_deg": null,
+        "civil_twilight_lat_deg": null,
+        "fl350_cockpit_sunrise_lat_deg": null,
+        "sea_level_sunrise_lat_deg": null,
+        "visual_swell_plus2_lat_deg": null,
+        "visual_swell_plus6_lat_deg": -39.549226950138355
+      }
+    },
+    "arc_profile_001929": [
+      {
+        "lat_deg": -20.0,
+        "lon_deg": 104.5352381455964,
+        "alt_km": 10.668,
+        "geom_el_a1_deg": 17.364169616576497,
+        "geom_el_a2_deg": 17.36404478659243,
+        "ephemeris_diff_deg": 0.000124829984066821,
+        "azimuth_deg": 89.04263271192151,
+        "sea_refraction_deg": 0.05212671688166574,
+        "apparent_sea_el_deg": 17.416296333458163,
+        "geom_dip_deg": 3.315798663477537,
+        "eff_dip_deg": 3.093051651452081,
+        "cockpit_upper_limb_margin_deg": 21.29055460136191,
+        "sea_upper_limb_margin_deg": 18.19750294990983
+      },
+      {
+        "lat_deg": -25.0,
+        "lon_deg": 101.8891928564712,
+        "alt_km": 10.668,
+        "geom_el_a1_deg": 14.815904867194506,
+        "geom_el_a2_deg": 14.815891519726017,
+        "ephemeris_diff_deg": 1.3347468488689174e-05,
+        "azimuth_deg": 88.62786582347036,
+        "sea_refraction_deg": 0.06112159706888739,
+        "apparent_sea_el_deg": 14.877026464263393,
+        "geom_dip_deg": 3.315115022084204,
+        "eff_dip_deg": 3.0924138197083413,
+        "cockpit_upper_limb_margin_deg": 18.74165202023618,
+        "sea_upper_limb_margin_deg": 15.64923820052784
+      },
+      {
+        "lat_deg": -28.0,
+        "lon_deg": 99.81999549124282,
+        "alt_km": 10.668,
+        "geom_el_a1_deg": 12.897155253760054,
+        "geom_el_a2_deg": 12.897207959744348,
+        "ephemeris_diff_deg": 5.270598429341078e-05,
+        "azimuth_deg": 88.82172723476488,
+        "sea_refraction_deg": 0.06997060131833734,
+        "apparent_sea_el_deg": 12.967125855078391,
+        "geom_dip_deg": 3.3146512851412893,
+        "eff_dip_deg": 3.091981157031679,
+        "cockpit_upper_limb_margin_deg": 16.822469744125065,
+        "sea_upper_limb_margin_deg": 13.730488587093388
+      },
+      {
+        "lat_deg": -30.0,
+        "lon_deg": 98.18198577191362,
+        "alt_km": 10.668,
+        "geom_el_a1_deg": 11.429826676872587,
+        "geom_el_a2_deg": 11.429923113387362,
+        "ephemeris_diff_deg": 9.643651477553306e-05,
+        "azimuth_deg": 89.19031916099419,
+        "sea_refraction_deg": 0.07848892793233538,
+        "apparent_sea_el_deg": 11.508315604804922,
+        "geom_dip_deg": 3.3143228763716435,
+        "eff_dip_deg": 3.091674754425032,
+        "cockpit_upper_limb_margin_deg": 15.354834764630953,
+        "sea_upper_limb_margin_deg": 12.26316001020592
+      },
+      {
+        "lat_deg": -32.0,
+        "lon_deg": 96.28698105780899,
+        "alt_km": 10.668,
+        "geom_el_a1_deg": 9.78760434614915,
+        "geom_el_a2_deg": 9.78774438891668,
+        "ephemeris_diff_deg": 0.0001400427675299909,
+        "azimuth_deg": 89.79461320827222,
+        "sea_refraction_deg": 0.09060679673624077,
+        "apparent_sea_el_deg": 9.878211142885391,
+        "geom_dip_deg": 3.313980917909364,
+        "eff_dip_deg": 3.091355710087273,
+        "cockpit_upper_limb_margin_deg": 13.712293389569757,
+        "sea_upper_limb_margin_deg": 10.620937679482484
+      },
+      {
+        "lat_deg": -34.234,
+        "lon_deg": 93.78699999985037,
+        "alt_km": 10.668,
+        "geom_el_a1_deg": 7.705290744541703,
+        "geom_el_a2_deg": 7.70547960669164,
+        "ephemeris_diff_deg": 0.00018886214993685257,
+        "azimuth_deg": 90.81545673801759,
+        "sea_refraction_deg": 0.11201390078031334,
+        "apparent_sea_el_deg": 7.817304645322016,
+        "geom_dip_deg": 3.3135849737867504,
+        "eff_dip_deg": 3.0909862976097697,
+        "cockpit_upper_limb_margin_deg": 11.629610375484805,
+        "sea_upper_limb_margin_deg": 8.538624077875037
+      },
+      {
+        "lat_deg": -35.6,
+        "lon_deg": 92.00410909278833,
+        "alt_km": 10.668,
+        "geom_el_a1_deg": 6.273167629714727,
+        "geom_el_a2_deg": 6.2733866071812825,
+        "ephemeris_diff_deg": 0.00021897746655508143,
+        "azimuth_deg": 91.66478761422741,
+        "sea_refraction_deg": 0.13306875178014416,
+        "apparent_sea_el_deg": 6.406236381494872,
+        "geom_dip_deg": 3.3133365901102247,
+        "eff_dip_deg": 3.0907545577777435,
+        "cockpit_upper_limb_margin_deg": 10.197255520825804,
+        "sea_upper_limb_margin_deg": 7.1065009630480604
+      },
+      {
+        "lat_deg": -38.0,
+        "lon_deg": 88.22358741991462,
+        "alt_km": 10.668,
+        "geom_el_a1_deg": 3.3614313292129046,
+        "geom_el_a2_deg": 3.361704453693183,
+        "ephemeris_diff_deg": 0.0002731244802784971,
+        "azimuth_deg": 93.71642173895056,
+        "sea_refraction_deg": 0.2093281927327341,
+        "apparent_sea_el_deg": 3.5707595219456385,
+        "geom_dip_deg": 3.3128906480098883,
+        "eff_dip_deg": 3.090338497660759,
+        "cockpit_upper_limb_margin_deg": 7.285103160206997,
+        "sea_upper_limb_margin_deg": 4.194764662546238
+      },
+      {
+        "lat_deg": -40.0,
+        "lon_deg": 84.11373313062103,
+        "alt_km": 10.668,
+        "geom_el_a1_deg": 0.35251146331277566,
+        "geom_el_a2_deg": 0.35283237603715645,
+        "ephemeris_diff_deg": 0.0003209127243807841,
+        "azimuth_deg": 96.2303312588207,
+        "sea_refraction_deg": 0.42880715786780943,
+        "apparent_sea_el_deg": 0.7813186211805851,
+        "geom_dip_deg": 3.3125116525260507,
+        "eff_dip_deg": 3.089984898180918,
+        "cockpit_upper_limb_margin_deg": 4.275829694827027,
+        "sea_upper_limb_margin_deg": 1.185844796646109
+      }
+    ]
+  },
+  "model_b": {
+    "configs": {
+      "clean": {
+        "l_over_d": 19.0,
+        "ias_kt": 235.0,
+        "glide_time_min": 21.460559842797736,
+        "ground_dist_opt_nm_at_35S": 119.33317693496528,
+        "opt_hdg_civil_twilight_limit_lat_deg": -40.0,
+        "opt_hdg_full_sunrise_limit_lat_deg": -40.0,
+        "opt_hdg_plus2_limit_lat_deg": -40.0,
+        "south_hdg_civil_twilight_limit_lat_deg": -40.0,
+        "south_hdg_full_sunrise_limit_lat_deg": -40.0
+      },
+      "rat": {
+        "l_over_d": 16.5,
+        "ias_kt": 230.0,
+        "glide_time_min": 19.050521707138397,
+        "ground_dist_opt_nm_at_35S": 103.82506963107743,
+        "opt_hdg_civil_twilight_limit_lat_deg": -40.0,
+        "opt_hdg_full_sunrise_limit_lat_deg": -40.0,
+        "opt_hdg_plus2_limit_lat_deg": -40.0,
+        "south_hdg_civil_twilight_limit_lat_deg": -40.0,
+        "south_hdg_full_sunrise_limit_lat_deg": -40.0
+      },
+      "flaps_ditching": {
+        "l_over_d": 12.0,
+        "ias_kt": 185.0,
+        "glide_time_min": 17.25309036437049,
+        "ground_dist_opt_nm_at_35S": 77.08039499845263,
+        "opt_hdg_civil_twilight_limit_lat_deg": -40.0,
+        "opt_hdg_full_sunrise_limit_lat_deg": -40.0,
+        "opt_hdg_plus2_limit_lat_deg": -40.0,
+        "south_hdg_civil_twilight_limit_lat_deg": -40.0,
+        "south_hdg_full_sunrise_limit_lat_deg": -40.0
+      },
+      "high_drag": {
+        "l_over_d": 8.0,
+        "ias_kt": 170.0,
+        "glide_time_min": 12.570784487260411,
+        "ground_dist_opt_nm_at_35S": 51.89247253134627,
+        "opt_hdg_civil_twilight_limit_lat_deg": -40.0,
+        "opt_hdg_full_sunrise_limit_lat_deg": -40.0,
+        "opt_hdg_plus2_limit_lat_deg": -40.0,
+        "south_hdg_civil_twilight_limit_lat_deg": -40.0,
+        "south_hdg_full_sunrise_limit_lat_deg": -40.0
+      }
+    },
+    "wind_sensitivity_rat": {
+      "still_air": {
+        "opt_hdg_full_sunrise_limit_lat_deg": -40.0,
+        "opt_hdg_civil_twilight_limit_lat_deg": -40.0,
+        "el_opt_at_34_23S_deg": 13.21742575584101,
+        "el_opt_at_35_60S_deg": 11.720624011932467
+      },
+      "nominal_20140308": {
+        "opt_hdg_full_sunrise_limit_lat_deg": -40.0,
+        "opt_hdg_civil_twilight_limit_lat_deg": -40.0,
+        "el_opt_at_34_23S_deg": 13.353335509748105,
+        "el_opt_at_35_60S_deg": 11.874363124979665
+      },
+      "minus_30kt": {
+        "opt_hdg_full_sunrise_limit_lat_deg": -40.0,
+        "opt_hdg_civil_twilight_limit_lat_deg": -40.0,
+        "el_opt_at_34_23S_deg": 13.255875836106688,
+        "el_opt_at_35_60S_deg": 11.776853847529743
+      },
+      "plus_30kt": {
+        "opt_hdg_full_sunrise_limit_lat_deg": -40.0,
+        "opt_hdg_civil_twilight_limit_lat_deg": -40.0,
+        "el_opt_at_34_23S_deg": 13.450789081823295,
+        "el_opt_at_35_60S_deg": 11.971867482298578
+      }
+    }
+  },
+  "model_c": {
+    "profile_rat_opt_glide": [
+      {
+        "lat0_deg": -20.0,
+        "lon0_deg": 104.5352381455964,
+        "opt_heading_deg": 88.0,
+        "glide_time_min": 19.050521707138397,
+        "td_lat_deg": -19.944508939728934,
+        "td_lon_deg": 106.19857437340835,
+        "td_geom_el_deg": 23.400341673838483,
+        "marine_retracted_flap": {
+          "td_geom_el_deg": 23.400341673838483,
+          "p_visual": 0.9999995097108924,
+          "ln_bf_light_only": 0.6491972954335812,
+          "ln_bf_debris": -1.5353299402803784,
+          "ln_bf_bfo": -1.6094379124341005,
+          "ln_bf_light_debris": -0.8861326448467972,
+          "ln_bf_full": -2.4955705572808977,
+          "posterior_h1_light_debris": 0.2919085580381032,
+          "posterior_h1_full": 0.07616928438489078
+        },
+        "best_case_clear_rat_no_bfo": {
+          "td_geom_el_deg": 23.400341673838483,
+          "p_visual": 0.999999910455993,
+          "ln_bf_light_only": 0.6247330075388889,
+          "ln_bf_debris": 0.0,
+          "ln_bf_bfo": 0.0,
+          "ln_bf_light_debris": 0.6247330075388889,
+          "ln_bf_full": 0.6247330075388889,
+          "posterior_h1_light_debris": 0.6512942304429483,
+          "posterior_h1_full": 0.6512942304429483
+        }
+      },
+      {
+        "lat0_deg": -25.0,
+        "lon0_deg": 101.8891928564712,
+        "opt_heading_deg": 86.0,
+        "glide_time_min": 19.050521707138397,
+        "td_lat_deg": -24.889153696217527,
+        "td_lon_deg": 103.65605969948581,
+        "td_geom_el_deg": 20.732717049280662,
+        "marine_retracted_flap": {
+          "td_geom_el_deg": 20.732717049280662,
+          "p_visual": 0.9999974026241037,
+          "ln_bf_light_only": 0.6491951883435396,
+          "ln_bf_debris": -1.5353299402803784,
+          "ln_bf_bfo": -1.6094379124341005,
+          "ln_bf_light_debris": -0.8861347519368388,
+          "ln_bf_full": -2.4955726643709393,
+          "posterior_h1_light_debris": 0.2919081225070984,
+          "posterior_h1_full": 0.07616913611431307
+        },
+        "best_case_clear_rat_no_bfo": {
+          "td_geom_el_deg": 20.732717049280662,
+          "p_visual": 0.999999525626402,
+          "ln_bf_light_only": 0.6247326227091894,
+          "ln_bf_debris": 0.0,
+          "ln_bf_bfo": 0.0,
+          "ln_bf_light_debris": 0.6247326227091894,
+          "ln_bf_full": 0.6247326227091894,
+          "posterior_h1_light_debris": 0.6512941430442486,
+          "posterior_h1_full": 0.6512941430442486
+        }
+      },
+      {
+        "lat0_deg": -28.0,
+        "lon0_deg": 99.81999549124282,
+        "opt_heading_deg": 86.0,
+        "glide_time_min": 19.050521707138397,
+        "td_lat_deg": -27.889200204503283,
+        "td_lon_deg": 101.67065493755666,
+        "td_geom_el_deg": 18.735512528956843,
+        "marine_retracted_flap": {
+          "td_geom_el_deg": 18.735512528956843,
+          "p_visual": 0.999990950194889,
+          "ln_bf_light_only": 0.6491887358767483,
+          "ln_bf_debris": -1.5353299402803784,
+          "ln_bf_bfo": -1.6094379124341005,
+          "ln_bf_light_debris": -0.8861412044036301,
+          "ln_bf_full": -2.495579116837731,
+          "posterior_h1_light_debris": 0.29190678879838905,
+          "posterior_h1_full": 0.07616868207225068
+        },
+        "best_case_clear_rat_no_bfo": {
+          "td_geom_el_deg": 18.735512528956843,
+          "p_visual": 0.9999983471658003,
+          "ln_bf_light_only": 0.6247314442473342,
+          "ln_bf_debris": 0.0,
+          "ln_bf_bfo": 0.0,
+          "ln_bf_light_debris": 0.6247314442473342,
+          "ln_bf_full": 0.6247314442473342,
+          "posterior_h1_light_debris": 0.651293875403632,
+          "posterior_h1_full": 0.651293875403632
+        }
+      },
+      {
+        "lat0_deg": -30.0,
+        "lon0_deg": 98.18198577191362,
+        "opt_heading_deg": 86.0,
+        "glide_time_min": 19.050521707138397,
+        "td_lat_deg": -29.889233141003963,
+        "td_lon_deg": 100.09406545291068,
+        "td_geom_el_deg": 17.210174594769917,
+        "marine_retracted_flap": {
+          "td_geom_el_deg": 17.210174594769917,
+          "p_visual": 0.9999765222247965,
+          "ln_bf_light_only": 0.6491743076719982,
+          "ln_bf_debris": -1.5353299402803784,
+          "ln_bf_bfo": -1.6094379124341005,
+          "ln_bf_light_debris": -0.8861556326083802,
+          "ln_bf_full": -2.495593545042481,
+          "posterior_h1_light_debris": 0.29190380653759723,
+          "posterior_h1_full": 0.07616766680877435
+        },
+        "best_case_clear_rat_no_bfo": {
+          "td_geom_el_deg": 17.210174594769917,
+          "p_visual": 0.9999957119804842,
+          "ln_bf_light_only": 0.6247288090541905,
+          "ln_bf_debris": 0.0,
+          "ln_bf_bfo": 0.0,
+          "ln_bf_light_debris": 0.6247288090541905,
+          "ln_bf_full": 0.6247288090541905,
+          "posterior_h1_light_debris": 0.6512932769242483,
+          "posterior_h1_full": 0.6512932769242483
+        }
+      },
+      {
+        "lat0_deg": -32.0,
+        "lon0_deg": 96.28698105780899,
+        "opt_heading_deg": 88.0,
+        "glide_time_min": 19.050521707138397,
+        "td_lat_deg": -31.944600210191847,
+        "td_lon_deg": 98.27422885498618,
+        "td_geom_el_deg": 15.509009050732892,
+        "marine_retracted_flap": {
+          "td_geom_el_deg": 15.509009050732892,
+          "p_visual": 0.9999320205813826,
+          "ln_bf_light_only": 0.6491298039934863,
+          "ln_bf_debris": -1.5353299402803784,
+          "ln_bf_bfo": -1.6094379124341005,
+          "ln_bf_light_debris": -0.8862001362868921,
+          "ln_bf_full": -2.4956380487209926,
+          "posterior_h1_light_debris": 0.29189460789159943,
+          "posterior_h1_full": 0.07616453531517496
+        },
+        "best_case_clear_rat_no_bfo": {
+          "td_geom_el_deg": 15.509009050732892,
+          "p_visual": 0.9999875832673212,
+          "ln_bf_light_only": 0.6247206802731328,
+          "ln_bf_debris": 0.0,
+          "ln_bf_bfo": 0.0,
+          "ln_bf_light_debris": 0.6247206802731328,
+          "ln_bf_full": 0.6247206802731328,
+          "posterior_h1_light_debris": 0.6512914307917127,
+          "posterior_h1_full": 0.6512914307917127
+        }
+      },
+      {
+        "lat0_deg": -34.234,
+        "lon0_deg": 93.78699999985037,
+        "opt_heading_deg": 88.0,
+        "glide_time_min": 19.050521707138397,
+        "td_lat_deg": -34.178620084100075,
+        "td_lon_deg": 95.86029079475395,
+        "td_geom_el_deg": 13.35545543313505,
+        "marine_retracted_flap": {
+          "td_geom_el_deg": 13.35545543313505,
+          "p_visual": 0.9997389168973798,
+          "ln_bf_light_only": 0.6489366685320622,
+          "ln_bf_debris": -1.5353299402803784,
+          "ln_bf_bfo": -1.6094379124341005,
+          "ln_bf_light_debris": -0.8863932717483162,
+          "ln_bf_full": -2.495831184182417,
+          "posterior_h1_light_debris": 0.291854689913181,
+          "posterior_h1_full": 0.07615094674072337
+        },
+        "best_case_clear_rat_no_bfo": {
+          "td_geom_el_deg": 13.35545543313505,
+          "p_visual": 0.999952297718515,
+          "ln_bf_light_only": 0.6246853936636249,
+          "ln_bf_debris": 0.0,
+          "ln_bf_bfo": 0.0,
+          "ln_bf_light_debris": 0.6246853936636249,
+          "ln_bf_full": 0.6246853936636249,
+          "posterior_h1_light_debris": 0.6512834167751821,
+          "posterior_h1_full": 0.6512834167751821
+        }
+      },
+      {
+        "lat0_deg": -35.6,
+        "lon0_deg": 92.00410909278833,
+        "opt_heading_deg": 88.0,
+        "glide_time_min": 19.050521707138397,
+        "td_lat_deg": -35.54463254984851,
+        "td_lon_deg": 94.13384659174272,
+        "td_geom_el_deg": 11.87605298854522,
+        "marine_retracted_flap": {
+          "td_geom_el_deg": 11.87605298854522,
+          "p_visual": 0.9993422845529556,
+          "ln_bf_light_only": 0.6485398538860729,
+          "ln_bf_debris": -1.5353299402803784,
+          "ln_bf_bfo": -1.6094379124341005,
+          "ln_bf_light_debris": -0.8867900863943055,
+          "ln_bf_full": -2.496227998828406,
+          "posterior_h1_light_debris": 0.2917726848102498,
+          "posterior_h1_full": 0.07612303473953683
+        },
+        "best_case_clear_rat_no_bfo": {
+          "td_geom_el_deg": 11.87605298854522,
+          "p_visual": 0.9998797551377269,
+          "ln_bf_light_only": 0.6246128449906337,
+          "ln_bf_debris": 0.0,
+          "ln_bf_bfo": 0.0,
+          "ln_bf_light_debris": 0.6246128449906337,
+          "ln_bf_full": 0.6246128449906337,
+          "posterior_h1_light_debris": 0.6512669398237969,
+          "posterior_h1_full": 0.6512669398237969
+        }
+      },
+      {
+        "lat0_deg": -38.0,
+        "lon0_deg": 88.22358741991462,
+        "opt_heading_deg": 90.0,
+        "glide_time_min": 19.050521707138397,
+        "td_lat_deg": -38.0,
+        "td_lon_deg": 90.46283196511655,
+        "td_geom_el_deg": 8.873098942078306,
+        "marine_retracted_flap": {
+          "td_geom_el_deg": 8.873098942078306,
+          "p_visual": 0.9957303111192348,
+          "ln_bf_light_only": 0.6449189556912822,
+          "ln_bf_debris": -1.5353299402803784,
+          "ln_bf_bfo": -1.6094379124341005,
+          "ln_bf_light_debris": -0.8904109845890962,
+          "ln_bf_full": -2.4998488970231967,
+          "posterior_h1_light_debris": 0.29102502192377483,
+          "posterior_h1_full": 0.07586877358040993
+        },
+        "best_case_clear_rat_no_bfo": {
+          "td_geom_el_deg": 8.873098942078306,
+          "p_visual": 0.9992150000282184,
+          "ln_bf_light_only": 0.6239477888372998,
+          "ln_bf_debris": 0.0,
+          "ln_bf_bfo": 0.0,
+          "ln_bf_light_debris": 0.6239477888372998,
+          "ln_bf_full": 0.6239477888372998,
+          "posterior_h1_light_debris": 0.6511158782008732,
+          "posterior_h1_full": 0.6511158782008732
+        }
+      },
+      {
+        "lat0_deg": -40.0,
+        "lon0_deg": 84.11373313062103,
+        "opt_heading_deg": 92.0,
+        "glide_time_min": 19.050521707138397,
+        "td_lat_deg": -40.05532553027473,
+        "td_lon_deg": 86.45082615571545,
+        "td_geom_el_deg": 5.775769923499254,
+        "marine_retracted_flap": {
+          "td_geom_el_deg": 5.775769923499254,
+          "p_visual": 0.9716495632436053,
+          "ln_bf_light_only": 0.6204377145515719,
+          "ln_bf_debris": -1.5353299402803784,
+          "ln_bf_bfo": -1.6094379124341005,
+          "ln_bf_light_debris": -0.9148922257288065,
+          "ln_bf_full": -2.524330138162907,
+          "posterior_h1_light_debris": 0.28599978064226056,
+          "posterior_h1_full": 0.07417005071658762
+        },
+        "best_case_clear_rat_no_bfo": {
+          "td_geom_el_deg": 5.775769923499254,
+          "p_visual": 0.9945863588218079,
+          "ln_bf_light_only": 0.6193047490468555,
+          "ln_bf_debris": 0.0,
+          "ln_bf_bfo": 0.0,
+          "ln_bf_light_debris": 0.6193047490468555,
+          "ln_bf_full": 0.6193047490468555,
+          "posterior_h1_light_debris": 0.6500604080892683,
+          "posterior_h1_full": 0.6500604080892683
+        }
+      }
+    ]
+  }
+}
